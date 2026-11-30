@@ -19,7 +19,7 @@ Each consumer keeps its own runner.
 
 ```sh
 composer require --dev upmind/provision-validation-conformance
-npm install --save-dev @upmind/provision-validation-conformance
+npm install --save-dev @upmind-automation/provision-validation-conformance
 ```
 
 Both packages have the same content and the same version.
@@ -153,7 +153,7 @@ in `rules.json`.
 Read every `validation/*.json` file from the installed package:
 
 - Composer: `vendor/upmind/provision-validation-conformance/validation`
-- npm: `node_modules/@upmind/provision-validation-conformance/validation`
+- npm: `node_modules/@upmind-automation/provision-validation-conformance/validation`
 
 For each case:
 
