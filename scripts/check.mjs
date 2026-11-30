@@ -149,6 +149,51 @@ for (const [alias, rule] of Object.entries(RULES.aliases)) {
   }
 }
 
+// The placeholders of each code that has them. All other codes have none.
+const PLACEHOLDERS = {
+  between: ['min', 'max'],
+  digits: ['digits'],
+  digits_between: ['min', 'max'],
+  max: ['max'],
+  max_digits: ['max'],
+  min: ['min'],
+  min_digits: ['min'],
+  multiple_of: ['value'],
+  size: ['size'],
+  step: ['step'],
+};
+const MESSAGES = join(ROOT, 'messages');
+
+for (const path of readdirSync(MESSAGES).filter((path) => path.endsWith('.json')).sort()) {
+  const error = (message) => errors.push(`messages/${path}: ${message}`);
+  let messages;
+
+  try {
+    messages = JSON.parse(readFileSync(join(MESSAGES, path), 'utf8'));
+  } catch (e) {
+    error(`invalid JSON: ${e.message}`);
+    continue;
+  }
+
+  if (Object.keys(messages).join() !== RULES.codes.join()) {
+    error('the keys must equal codes in rules.json, in the same order');
+  }
+
+  for (const [code, message] of Object.entries(messages)) {
+    if (typeof message !== 'string' || message.trim() === '') {
+      error(`${code}: the message must be a string with text`);
+      continue;
+    }
+
+    const used = [...message.matchAll(/\{([^}]*)\}/g)].map((match) => match[1]).sort();
+    const allowed = [...(PLACEHOLDERS[code.split('.')[0]] ?? [])].sort();
+
+    if (used.join() !== allowed.join()) {
+      error(`${code}: placeholders must be {${allowed.join('}, {')}}`.replace('{}', 'none'));
+    }
+  }
+}
+
 if (errors.length > 0) {
   console.error(errors.join('\n'));
   console.error(`\n${errors.length} error(s)`);

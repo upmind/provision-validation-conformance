@@ -13,6 +13,7 @@ Each consumer keeps its own runner.
 
 `rules.json` lists the supported rules. Each supported rule has one case file,
 `validation/<rule>.json`.
+`messages/en.json` has an English message for each error code.
 
 ## Install
 
@@ -88,6 +89,41 @@ can map a code to a message, whichever validator reports it.
   `exclude_if`.
 
 The rule name of a code is the part before the `.`.
+
+## Messages
+
+`messages/en.json` has one English message for each error code. Use it as it
+is, or as the source for translations.
+
+```json
+{
+  "required": "This field is required.",
+  "min.string": "Must be {min} or more characters."
+}
+```
+
+- A message does not name the field. Show it next to the field.
+- A placeholder is a name in braces, e.g. `{min}`. This is the simple argument
+  syntax of ICU MessageFormat.
+- A placeholder is always a number. Its value is a parameter of the rule, as
+  the rule string has it. For `min:3`, `{min}` is `3`.
+- The messages are not part of the conformance cases. A validator can use
+  other text.
+
+| Codes | Placeholders | Rule parameters |
+| --- | --- | --- |
+| `between.*`, `digits_between` | `{min}`, `{max}` | first, second |
+| `min.*`, `min_digits` | `{min}` | first |
+| `max.*`, `max_digits` | `{max}` | first |
+| `size.*` | `{size}` | first |
+| `digits` | `{digits}` | first |
+| `multiple_of` | `{value}` | first |
+| `step` | `{step}` | first |
+
+All other messages have no placeholder.
+
+To add a language, add `messages/<language>.json` with the same keys and the
+same placeholders.
 
 ## Rule names
 

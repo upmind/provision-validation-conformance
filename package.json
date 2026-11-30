@@ -8,6 +8,7 @@
     "url": "git+https://github.com/upmind/provision-validation-conformance.git"
   },
   "files": [
+    "messages",
     "validation",
     "rules.json",
     "schema.json"

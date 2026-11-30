@@ -6,6 +6,7 @@
   the rule name, or `rule.variant` for a size rule, e.g. `min.string`. A
   runner must compare error codes.
 - Add `codes` to `rules.json`: the 120 error codes.
+- Add `messages/en.json`: an English message for each error code.
 - Add a `min` case for an array without an `array` rule.
 
 ## 1.1.0
