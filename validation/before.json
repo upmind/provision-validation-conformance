@@ -24,7 +24,7 @@
         "value": "2024-01-15"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "before"
         ]
@@ -41,7 +41,7 @@
         "value": "2024-01-16"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "before"
         ]
@@ -84,7 +84,7 @@
         "value": "2024-01-15"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "before"
         ]
@@ -101,7 +101,7 @@
         "value": "2024-01-14"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "before"
         ]
@@ -143,7 +143,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "before"
         ]

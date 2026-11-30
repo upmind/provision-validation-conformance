@@ -58,7 +58,7 @@
         }
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "array_keys"
         ]
@@ -104,7 +104,7 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "array_keys"
         ]
@@ -121,7 +121,7 @@
         "value": "a"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "array_keys"
         ]
@@ -138,7 +138,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "array_keys"
         ]

@@ -27,7 +27,7 @@
         "b": "y"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "present_with_all"
         ]

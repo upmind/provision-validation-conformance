@@ -41,7 +41,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "integer"
         ]

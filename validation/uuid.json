@@ -72,7 +72,7 @@
         "value": "9b2d0b6e4c3a4f5e8a1b2c3d4e5f6a7b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uuid"
         ]
@@ -89,7 +89,7 @@
         "value": "9b2d0b6e-4c3a-4f5e-8a1b-2c3d4e5f6a7"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uuid"
         ]
@@ -106,7 +106,7 @@
         "value": "9b2d0b6e-4c3a-4f5e-8a1b-2c3d4e5f6a7g"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uuid"
         ]
@@ -123,7 +123,7 @@
         "value": "{9b2d0b6e-4c3a-4f5e-8a1b-2c3d4e5f6a7b}"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uuid"
         ]
@@ -152,7 +152,7 @@
         "value": "c232ab00-9414-11ec-b3c8-9f6bdeced846"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uuid"
         ]
@@ -169,7 +169,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uuid"
         ]
@@ -186,7 +186,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uuid"
         ]

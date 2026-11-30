@@ -46,7 +46,7 @@
         "value": "2024-01-02"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "date_format"
         ]
@@ -63,7 +63,7 @@
         "value": "2024-01-02T03:04:05"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "date_format"
         ]
@@ -80,7 +80,7 @@
         "value": "2024-02-30"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "date_format"
         ]
@@ -97,7 +97,7 @@
         "value": "2024-1-2"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "date_format"
         ]
@@ -114,7 +114,7 @@
         "value": 20240102
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "date_format"
         ]

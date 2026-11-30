@@ -70,7 +70,7 @@
         "value": "a b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha_dash_dot"
         ]
@@ -87,7 +87,7 @@
         "value": "a/b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha_dash_dot"
         ]
@@ -104,7 +104,7 @@
         "value": "a@b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha_dash_dot"
         ]
@@ -121,7 +121,7 @@
         "value": "naïve"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha_dash_dot"
         ]
@@ -138,7 +138,7 @@
         "value": "a b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha_dash_dot"
         ]

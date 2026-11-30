@@ -38,7 +38,7 @@
         "value": "x"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "prohibited_unless"
         ]
@@ -68,7 +68,7 @@
         "value": "x"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "prohibited_unless"
         ]

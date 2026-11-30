@@ -36,7 +36,7 @@
         "value": "AbC"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uppercase"
         ]
@@ -53,7 +53,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uppercase"
         ]
@@ -94,7 +94,7 @@
         "value": "é"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uppercase"
         ]
@@ -111,7 +111,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uppercase"
         ]
@@ -128,7 +128,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "uppercase"
         ]

@@ -13,6 +13,7 @@ Each consumer keeps its own runner.
 
 `rules.json` lists the supported rules. Each supported rule has one case file,
 `validation/<rule>.json`.
+`messages/en.json` has an English message for each error code.
 
 ## Install
 
@@ -42,7 +43,7 @@ Both packages have the same content and the same version.
       "rules": { "value": ["string", "max:3"] },
       "data": { "value": "abcd" },
       "valid": false,
-      "failed": { "value": ["max"] }
+      "error_codes": { "value": ["max.string"] }
     }
   ]
 }
@@ -55,8 +56,8 @@ Both packages have the same content and the same version.
   Field names can use dot notation and `*` wildcards.
 - `data`: the input data. A field that is not in `data` is missing.
 - `valid`: whether the data passes all rules.
-- `failed`: for invalid cases only. The rules that fail, per field. The order
-  is not significant.
+- `error_codes`: for invalid cases only. The error codes, per field. The order is
+  not significant. See [Error codes](#error-codes).
 
 ## Supported rules
 
@@ -68,6 +69,61 @@ Both packages have the same content and the same version.
 - `aliases`: other names of supported rules.
 
 Validators must reject every rule which is not in the list.
+
+## Error codes
+
+A validator reports one error code for each rule that fails. An application
+can map a code to a message, whichever validator reports it.
+
+`error_codes` in `rules.json` lists every code.
+
+- The code of most rules is the canonical rule name, e.g. `required`.
+- The code of a size rule is `rule.variant`. The size rules are `between`,
+  `gt`, `gte`, `lt`, `lte`, `max`, `min` and `size`. The variants are
+  `numeric`, `array` and `string`.
+- The other rules of the field give the variant. The value does not.
+  1. `numeric`: the field has `numeric`, `integer` or `decimal`.
+  2. `array`: the field has `array` or `list`.
+  3. `string`: all other fields.
+- Some rules have no code, because they never fail, e.g. `nullable` and
+  `exclude_if`.
+
+The rule name of a code is the part before the `.`.
+
+## Messages
+
+`messages/en.json` has one English message for each error code. Use it as it
+is, or as the source for translations.
+
+```json
+{
+  "required": "This field is required.",
+  "min.string": "Must be {min} or more characters."
+}
+```
+
+- A message does not name the field. Show it next to the field.
+- A placeholder is a name in braces, e.g. `{min}`. This is the simple argument
+  syntax of ICU MessageFormat.
+- A placeholder is always a number. Its value is a parameter of the rule, as
+  the rule string has it. For `min:3`, `{min}` is `3`.
+- The messages are not part of the conformance cases. A validator can use
+  other text.
+
+| Codes | Placeholders | Rule parameters |
+| --- | --- | --- |
+| `between.*`, `digits_between` | `{min}`, `{max}` | first, second |
+| `min.*`, `min_digits` | `{min}` | first |
+| `max.*`, `max_digits` | `{max}` | first |
+| `size.*` | `{size}` | first |
+| `digits` | `{digits}` | first |
+| `multiple_of` | `{value}` | first |
+| `step` | `{step}` | first |
+
+All other messages have no placeholder.
+
+To add a language, add `messages/<language>.json` with the same keys and the
+same placeholders.
 
 ## Rule names
 
@@ -96,18 +152,19 @@ Read every `validation/*.json` file from the installed package:
 For each case:
 
 1. Validate `data` against `rules`.
-2. Get the canonical names of the failed rules, per field.
-3. The case conforms if the result equals `valid` and the failed rules equal
-   `failed`. Ignore the order. A valid case has no failed rules. An error,
+2. Get the error codes, per field.
+3. The case conforms if the result equals `valid` and the error codes equal
+   `error_codes`. Ignore the order. A valid case has no error codes. An error,
    e.g. an exception, does not conform.
 
 Also check that your validator supports every rule in `rules.json` and rejects
-every other rule.
+every other rule, and that it can report no code which is not in `rules.json`.
 
 ## Add or change cases
 
 1. Edit `validation/<rule>.json`. Keep the keys `name`, `rules`, `data`,
-   `valid` first, in that order. For a new rule, also add it to `rules.json`.
+   `valid` first, in that order. For a new rule, also add it and its error codes to
+   `rules.json`.
 2. Run the checks:
 
    ```sh

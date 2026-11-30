@@ -30,6 +30,7 @@ const validate = new Ajv2020({ allErrors: true, allowUnionTypes: true }).compile
 );
 const paths = readdirSync(DIRECTORY).filter((path) => path.endsWith('.json')).sort();
 let caseCount = 0;
+const usedCodes = new Set();
 
 if (paths.length === 0) {
   errors.push('validation/ has no case files');
@@ -82,8 +83,16 @@ for (const path of paths) {
       error(`${label}: keys must start with ${FIRST_KEYS.join(', ')}`);
     }
 
-    if ('failed' in c === c.valid) {
-      error(`${label}: failed must be present only on invalid cases`);
+    if ('error_codes' in c === c.valid) {
+      error(`${label}: error_codes must be present only on invalid cases`);
+    }
+
+    for (const code of Object.values(c.error_codes ?? {}).flat()) {
+      usedCodes.add(code);
+
+      if (!RULES.error_codes.includes(code)) {
+        error(`${label}: code ${code} is not in rules.json`);
+      }
     }
 
     for (const rules of Object.values(c.rules)) {
@@ -116,9 +125,72 @@ for (const rule of files.filter((rule) => !supported.includes(rule))) {
   errors.push(`rules.json: ${rule}.json has cases, but the rule is not in rules`);
 }
 
+if (!isSorted(RULES.error_codes)) {
+  errors.push('rules.json: error_codes is not sorted');
+}
+
+if (new Set(RULES.error_codes).size !== RULES.error_codes.length) {
+  errors.push('rules.json: a code is listed twice');
+}
+
+for (const code of RULES.error_codes) {
+  if (!supported.includes(code.split('.')[0])) {
+    errors.push(`rules.json: code ${code} does not start with a rule name`);
+  }
+
+  if (!usedCodes.has(code)) {
+    errors.push(`rules.json: no case has code ${code}`);
+  }
+}
+
 for (const [alias, rule] of Object.entries(RULES.aliases)) {
   if (!supported.includes(rule) || supported.includes(alias)) {
     errors.push(`rules.json: alias ${alias} must name a rule and must not be one`);
+  }
+}
+
+// The placeholders of each code that has them. All other codes have none.
+const PLACEHOLDERS = {
+  between: ['min', 'max'],
+  digits: ['digits'],
+  digits_between: ['min', 'max'],
+  max: ['max'],
+  max_digits: ['max'],
+  min: ['min'],
+  min_digits: ['min'],
+  multiple_of: ['value'],
+  size: ['size'],
+  step: ['step'],
+};
+const MESSAGES = join(ROOT, 'messages');
+
+for (const path of readdirSync(MESSAGES).filter((path) => path.endsWith('.json')).sort()) {
+  const error = (message) => errors.push(`messages/${path}: ${message}`);
+  let messages;
+
+  try {
+    messages = JSON.parse(readFileSync(join(MESSAGES, path), 'utf8'));
+  } catch (e) {
+    error(`invalid JSON: ${e.message}`);
+    continue;
+  }
+
+  if (Object.keys(messages).join() !== RULES.error_codes.join()) {
+    error('the keys must equal error_codes in rules.json, in the same order');
+  }
+
+  for (const [code, message] of Object.entries(messages)) {
+    if (typeof message !== 'string' || message.trim() === '') {
+      error(`${code}: the message must be a string with text`);
+      continue;
+    }
+
+    const used = [...message.matchAll(/\{([^}]*)\}/g)].map((match) => match[1]).sort();
+    const allowed = [...(PLACEHOLDERS[code.split('.')[0]] ?? [])].sort();
+
+    if (used.join() !== allowed.join()) {
+      error(`${code}: placeholders must be {${allowed.join('}, {')}}`.replace('{}', 'none'));
+    }
   }
 }
 
@@ -128,4 +200,6 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`OK: ${supported.length} supported rules, ${paths.length} case files, ${caseCount} cases`);
+console.log(
+  `OK: ${supported.length} supported rules, ${RULES.error_codes.length} codes, ${paths.length} case files, ${caseCount} cases`,
+);

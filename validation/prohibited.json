@@ -70,7 +70,7 @@
         "value": "x"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "prohibited"
         ]
@@ -87,7 +87,7 @@
         "value": false
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "prohibited"
         ]
@@ -104,7 +104,7 @@
         "value": 0
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "prohibited"
         ]

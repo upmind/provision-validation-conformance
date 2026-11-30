@@ -84,7 +84,7 @@
         "value": "no"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "accepted"
         ]
@@ -101,7 +101,7 @@
         "value": false
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "accepted"
         ]
@@ -118,7 +118,7 @@
         "value": 0
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "accepted"
         ]
@@ -133,7 +133,7 @@
       },
       "data": {},
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "accepted"
         ]

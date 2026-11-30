@@ -34,7 +34,7 @@
       },
       "data": {},
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "required_without_all"
         ]
@@ -52,7 +52,7 @@
         "b": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "required_without_all"
         ]

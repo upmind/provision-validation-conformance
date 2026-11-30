@@ -105,9 +105,9 @@
         "value": "ab"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
-          "min"
+          "min.string"
         ]
       }
     },
@@ -123,9 +123,9 @@
         "value": 0
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
-          "min"
+          "min.numeric"
         ]
       }
     },
@@ -141,9 +141,9 @@
         "value": "9"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
-          "min"
+          "min.numeric"
         ]
       }
     },
@@ -161,9 +161,9 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
-          "min"
+          "min.array"
         ]
       }
     },
@@ -178,9 +178,29 @@
         "value": 12
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
-          "min"
+          "min.string"
+        ]
+      }
+    },
+    {
+      "name": "array without an array rule has the string variant",
+      "rules": {
+        "value": [
+          "min:3"
+        ]
+      },
+      "data": {
+        "value": [
+          1,
+          2
+        ]
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "min.string"
         ]
       }
     }

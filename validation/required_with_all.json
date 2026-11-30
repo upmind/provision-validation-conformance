@@ -27,7 +27,7 @@
         "b": "y"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "required_with_all"
         ]
@@ -46,7 +46,7 @@
         "value": ""
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "required_with_all"
         ]
@@ -98,7 +98,7 @@
         "a": "x"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "required_with_all"
         ]

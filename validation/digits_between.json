@@ -48,7 +48,7 @@
         "value": "1"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "digits_between"
         ]
@@ -65,7 +65,7 @@
         "value": "12345"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "digits_between"
         ]
@@ -82,7 +82,7 @@
         "value": "-12"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "digits_between"
         ]
@@ -99,7 +99,7 @@
         "value": "1.2"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "digits_between"
         ]
@@ -116,7 +116,7 @@
         "value": "12a"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "digits_between"
         ]
@@ -133,7 +133,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "digits_between"
         ]

@@ -72,7 +72,7 @@
         "value": "#abcde"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "hex_color"
         ]
@@ -89,7 +89,7 @@
         "value": "a1b2c3"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "hex_color"
         ]
@@ -106,7 +106,7 @@
         "value": "#ggg"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "hex_color"
         ]
@@ -123,7 +123,7 @@
         "value": "red"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "hex_color"
         ]
@@ -140,7 +140,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "hex_color"
         ]
@@ -157,7 +157,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "hex_color"
         ]

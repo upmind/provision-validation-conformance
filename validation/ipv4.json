@@ -36,7 +36,7 @@
         "value": "2001:db8::1"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ipv4"
         ]
@@ -53,7 +53,7 @@
         "value": "192.0.2.256"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ipv4"
         ]
@@ -70,7 +70,7 @@
         "value": "192.0.2"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ipv4"
         ]
@@ -87,7 +87,7 @@
         "value": "192.0.2.01"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ipv4"
         ]
@@ -104,7 +104,7 @@
         "value": "192.0.2.0/24"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ipv4"
         ]
@@ -121,7 +121,7 @@
         "value": 1
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ipv4"
         ]
@@ -138,7 +138,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ipv4"
         ]

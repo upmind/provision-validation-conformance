@@ -94,7 +94,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "numeric"
         ]
@@ -111,7 +111,7 @@
         "value": "1,000"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "numeric"
         ]
@@ -128,7 +128,7 @@
         "value": "0x1A"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "numeric"
         ]
@@ -145,7 +145,7 @@
         "value": true
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "numeric"
         ]
@@ -162,7 +162,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "numeric"
         ]

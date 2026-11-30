@@ -50,7 +50,7 @@
         "type": "b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "present_unless"
         ]
@@ -65,7 +65,7 @@
       },
       "data": {},
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "present_unless"
         ]

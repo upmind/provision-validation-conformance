@@ -24,7 +24,7 @@
         "value": "héllo"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ascii"
         ]
@@ -41,7 +41,7 @@
         "value": "ok 👍"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ascii"
         ]
@@ -58,7 +58,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ascii"
         ]
@@ -77,7 +77,7 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ascii"
         ]
@@ -94,7 +94,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "ascii"
         ]

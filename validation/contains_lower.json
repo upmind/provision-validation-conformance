@@ -58,7 +58,7 @@
         "value": "ABC"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "contains_lower"
         ]
@@ -75,7 +75,7 @@
         "value": "123!"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "contains_lower"
         ]
@@ -92,7 +92,7 @@
         "value": "É"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "contains_lower"
         ]
@@ -109,7 +109,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "contains_lower"
         ]

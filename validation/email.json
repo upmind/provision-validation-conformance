@@ -58,7 +58,7 @@
         "value": "user"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "email"
         ]
@@ -75,7 +75,7 @@
         "value": "user@@example.com"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "email"
         ]
@@ -92,7 +92,7 @@
         "value": "user@exa mple.com"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "email"
         ]
@@ -109,7 +109,7 @@
         "value": "@example.com"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "email"
         ]
@@ -126,7 +126,7 @@
         "value": "user@"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "email"
         ]
@@ -143,7 +143,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "email"
         ]

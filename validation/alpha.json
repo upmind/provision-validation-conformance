@@ -36,7 +36,7 @@
         "value": "abc1"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha"
         ]
@@ -53,7 +53,7 @@
         "value": "ab c"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha"
         ]
@@ -70,7 +70,7 @@
         "value": "ab-c"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha"
         ]
@@ -87,7 +87,7 @@
         "value": 1
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha"
         ]
@@ -104,7 +104,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha"
         ]
@@ -123,7 +123,7 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha"
         ]
@@ -164,7 +164,7 @@
         "value": "héllo"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha"
         ]

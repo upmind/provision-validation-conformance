@@ -41,7 +41,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "integer"
         ]
@@ -59,7 +59,7 @@
         "type": "b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "required"
         ]
@@ -77,7 +77,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "integer"
         ]
@@ -124,7 +124,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "integer"
         ]

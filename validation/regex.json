@@ -94,7 +94,7 @@
         "value": "abc1"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "regex"
         ]
@@ -111,7 +111,7 @@
         "value": "ABC"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "regex"
         ]
@@ -128,7 +128,7 @@
         "value": "c"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "regex"
         ]
@@ -145,7 +145,7 @@
         "value": "a#b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "regex"
         ]
@@ -164,7 +164,7 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "regex"
         ]

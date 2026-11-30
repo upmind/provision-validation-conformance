@@ -36,7 +36,7 @@
         "value": "aGVsbG8"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "base64"
         ]
@@ -53,7 +53,7 @@
         "value": "aGVs*G8="
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "base64"
         ]
@@ -70,7 +70,7 @@
         "value": "_-8="
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "base64"
         ]
@@ -99,7 +99,7 @@
         "value": "hello world"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "base64"
         ]
@@ -116,7 +116,7 @@
         "value": 1234
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "base64"
         ]
@@ -133,7 +133,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "base64"
         ]
@@ -152,7 +152,7 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "base64"
         ]

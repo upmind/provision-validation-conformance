@@ -39,7 +39,7 @@
         "value": false
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "accepted_if"
         ]
@@ -56,7 +56,7 @@
         "type": "a"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "accepted_if"
         ]
@@ -74,7 +74,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "accepted_if"
         ]
@@ -115,7 +115,7 @@
         "value": "no"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "accepted_if"
         ]

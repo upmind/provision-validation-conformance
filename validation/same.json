@@ -26,7 +26,7 @@
         "value": "b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "same"
         ]
@@ -44,7 +44,7 @@
         "value": "A"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "same"
         ]
@@ -62,7 +62,7 @@
         "value": "1"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "same"
         ]
@@ -118,7 +118,7 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "same"
         ]
@@ -135,7 +135,7 @@
         "value": "a"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "same"
         ]

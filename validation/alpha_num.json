@@ -46,7 +46,7 @@
         "value": "a-b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha_num"
         ]
@@ -63,7 +63,7 @@
         "value": "a_b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha_num"
         ]
@@ -80,7 +80,7 @@
         "value": "a b"
       },
       "valid": false,
-      "failed": {
+      "error_codes": {
         "value": [
           "alpha_num"
         ]
