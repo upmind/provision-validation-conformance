@@ -62,7 +62,7 @@
         "value": null
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "string"
         ]
@@ -80,7 +80,7 @@
         "value": 1
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "string"
         ]

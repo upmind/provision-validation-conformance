@@ -126,7 +126,7 @@
         }
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "contact.name": [
           "required"
         ]
@@ -154,7 +154,7 @@
         }
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "contact.email": [
           "email"
         ]
@@ -179,7 +179,7 @@
         "contact": {}
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "contact.name": [
           "required"
         ]
@@ -203,7 +203,7 @@
       },
       "data": {},
       "valid": false,
-      "codes": {
+      "error_codes": {
         "contact": [
           "required"
         ]
@@ -228,7 +228,7 @@
         }
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "a.b.c": [
           "required"
         ]

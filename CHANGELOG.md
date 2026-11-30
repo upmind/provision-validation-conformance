@@ -2,10 +2,10 @@
 
 ## 2.0.0
 
-- **Breaking:** each invalid case has `codes` in place of `failed`. A code is
+- **Breaking:** each invalid case has `error_codes` in place of `failed`. A code is
   the rule name, or `rule.variant` for a size rule, e.g. `min.string`. A
   runner must compare error codes.
-- Add `codes` to `rules.json`: the 120 error codes.
+- Add `error_codes` to `rules.json`: the 120 error codes.
 - Add `messages/en.json`: an English message for each error code.
 - Add a `min` case for an array without an `array` rule.
 

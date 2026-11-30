@@ -48,7 +48,7 @@
         "value": "europe/london"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "timezone"
         ]
@@ -65,7 +65,7 @@
         "value": "+01:00"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "timezone"
         ]
@@ -82,7 +82,7 @@
         "value": "Mars/Phobos"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "timezone"
         ]
@@ -99,7 +99,7 @@
         "value": 1
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "timezone"
         ]
@@ -116,7 +116,7 @@
         "value": null
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "timezone"
         ]
@@ -145,7 +145,7 @@
         "value": "America/New_York"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "timezone"
         ]
@@ -174,7 +174,7 @@
         "value": "Europe/Paris"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "timezone"
         ]

@@ -26,7 +26,7 @@
         "value": 5
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "lt.numeric"
         ]
@@ -44,7 +44,7 @@
         "value": 6
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "lt.numeric"
         ]
@@ -62,7 +62,7 @@
         "value": "abc"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "lt.string"
         ]
@@ -80,7 +80,7 @@
         "value": "abc"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "lt.string"
         ]
@@ -101,7 +101,7 @@
         ]
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "lt.array"
         ]
@@ -140,7 +140,7 @@
         "value": 5
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "lt.numeric"
         ]
@@ -158,7 +158,7 @@
         "value": 1
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "lt.numeric"
         ]

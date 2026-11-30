@@ -46,7 +46,7 @@
         "value": ""
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "filled"
         ]
@@ -63,7 +63,7 @@
         "value": null
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "filled"
         ]
@@ -80,7 +80,7 @@
         "value": []
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "filled"
         ]

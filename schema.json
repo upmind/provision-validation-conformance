@@ -28,7 +28,7 @@
           },
           "data": { "type": ["object", "array"] },
           "valid": { "type": "boolean" },
-          "codes": {
+          "error_codes": {
             "type": "object",
             "minProperties": 1,
             "additionalProperties": {
@@ -39,8 +39,8 @@
           }
         },
         "if": { "properties": { "valid": { "const": false } } },
-        "then": { "required": ["codes"] },
-        "else": { "not": { "required": ["codes"] } }
+        "then": { "required": ["error_codes"] },
+        "else": { "not": { "required": ["error_codes"] } }
       }
     }
   }

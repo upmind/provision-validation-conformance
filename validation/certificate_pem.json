@@ -130,7 +130,7 @@
         "value": "not a certificate"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "certificate_pem"
         ]
@@ -147,7 +147,7 @@
         "value": "-----BEGIN EC PRIVATE KEY-----\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\n-----END EC PRIVATE KEY-----\n"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "certificate_pem"
         ]
@@ -164,7 +164,7 @@
         "value": "-----BEGIN CERTIFICATE-----\nCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC\n-----END CERTIFICATE-----\n"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "certificate_pem"
         ]
@@ -181,7 +181,7 @@
         "value": "-----BEGIN CERTIFICATE-----\nQUJD\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\n-----END CERTIFICATE-----\n"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "certificate_pem"
         ]
@@ -198,7 +198,7 @@
         "value": "-----BEGIN CERTIFICATE-----\nA*B\n-----END CERTIFICATE-----\n"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "certificate_pem"
         ]
@@ -215,7 +215,7 @@
         "value": "-----BEGIN CERTIFICATE-----\nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\n"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "certificate_pem"
         ]
@@ -232,7 +232,7 @@
         "value": 123
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "string"
         ]

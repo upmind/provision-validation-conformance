@@ -36,7 +36,7 @@
         "value": "2024-01-15 10:00:00"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "date_equals"
         ]
@@ -65,7 +65,7 @@
         "value": "2024-01-16"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "date_equals"
         ]
@@ -96,7 +96,7 @@
         "value": "2024-01-16"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "date_equals"
         ]
@@ -113,7 +113,7 @@
         "value": "abc"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "date_equals"
         ]
@@ -130,7 +130,7 @@
         "value": null
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "date_equals"
         ]

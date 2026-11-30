@@ -14,7 +14,7 @@
         "value": "abc"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "integer"
         ]
@@ -87,7 +87,7 @@
         "value": "abc"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "integer"
         ]

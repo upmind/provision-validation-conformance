@@ -24,7 +24,7 @@
         "value": "1.5"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]
@@ -41,7 +41,7 @@
         "value": "1.500"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]
@@ -58,7 +58,7 @@
         "value": "1"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]
@@ -87,7 +87,7 @@
         "value": 1.5
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]
@@ -140,7 +140,7 @@
         "value": "1.5555"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]
@@ -157,7 +157,7 @@
         "value": "1"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]
@@ -210,7 +210,7 @@
         "value": "1.5e1"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]
@@ -227,7 +227,7 @@
         "value": "abc"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]
@@ -244,7 +244,7 @@
         "value": null
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]
@@ -261,7 +261,7 @@
         "value": true
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "decimal"
         ]

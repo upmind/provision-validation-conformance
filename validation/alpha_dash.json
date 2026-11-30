@@ -58,7 +58,7 @@
         "value": "a.b"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "alpha_dash"
         ]
@@ -75,7 +75,7 @@
         "value": "a b"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "alpha_dash"
         ]
@@ -92,7 +92,7 @@
         "value": "a/b"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "alpha_dash"
         ]

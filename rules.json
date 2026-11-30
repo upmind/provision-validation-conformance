@@ -118,7 +118,7 @@
     "bool": "boolean",
     "int": "integer"
   },
-  "codes": [
+  "error_codes": [
     "accepted",
     "accepted_if",
     "after",

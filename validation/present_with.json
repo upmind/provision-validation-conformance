@@ -38,7 +38,7 @@
         "other": "a"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "present_with"
         ]
@@ -55,7 +55,7 @@
         "other": null
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "present_with"
         ]
@@ -82,7 +82,7 @@
         "b": "x"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "present_with"
         ]

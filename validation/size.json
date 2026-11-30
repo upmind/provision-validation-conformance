@@ -66,7 +66,7 @@
         "value": "GBR"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "size.string"
         ]
@@ -84,7 +84,7 @@
         "value": "G"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "size.string"
         ]
@@ -102,7 +102,7 @@
         "value": 4
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "size.numeric"
         ]
@@ -122,7 +122,7 @@
         ]
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "size.array"
         ]

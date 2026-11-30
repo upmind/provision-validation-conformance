@@ -39,7 +39,7 @@
         "value": 4
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "gte.numeric"
         ]
@@ -57,7 +57,7 @@
         "value": "abc"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "gte.string"
         ]
@@ -75,7 +75,7 @@
         "value": "abc"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "gte.string"
         ]
@@ -96,7 +96,7 @@
         ]
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "gte.array"
         ]
@@ -135,7 +135,7 @@
         "value": 4
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "gte.numeric"
         ]
@@ -153,7 +153,7 @@
         "value": 5
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "gte.numeric"
         ]

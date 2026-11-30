@@ -80,7 +80,7 @@
         "value": 1234
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "max.string"
         ]
@@ -109,7 +109,7 @@
         "value": "abcd"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "max.string"
         ]
@@ -127,7 +127,7 @@
         "value": 11
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "max.numeric"
         ]
@@ -145,7 +145,7 @@
         "value": "11"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "max.numeric"
         ]
@@ -167,7 +167,7 @@
         ]
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "max.array"
         ]

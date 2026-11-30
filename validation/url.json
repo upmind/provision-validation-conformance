@@ -94,7 +94,7 @@
         "value": "example.com"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "url"
         ]
@@ -111,7 +111,7 @@
         "value": "https://exa mple.com"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "url"
         ]
@@ -128,7 +128,7 @@
         "value": "https://"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "url"
         ]
@@ -145,7 +145,7 @@
         "value": "not a url"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "url"
         ]
@@ -162,7 +162,7 @@
         "value": 123
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "url"
         ]

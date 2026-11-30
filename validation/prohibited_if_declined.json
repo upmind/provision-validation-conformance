@@ -25,7 +25,7 @@
         "value": "x"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "prohibited_if_declined"
         ]
@@ -43,7 +43,7 @@
         "value": "x"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "prohibited_if_declined"
         ]

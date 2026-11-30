@@ -46,7 +46,7 @@
         "value": "cab"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "starts_with"
         ]
@@ -63,7 +63,7 @@
         "value": "AB"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "starts_with"
         ]

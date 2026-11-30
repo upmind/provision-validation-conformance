@@ -32,7 +32,7 @@
         ]
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "items.0": [
           "distinct"
         ],
@@ -70,7 +70,7 @@
         ]
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "items.0": [
           "distinct"
         ],
@@ -93,7 +93,7 @@
         ]
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "items.0": [
           "distinct"
         ],
@@ -166,7 +166,7 @@
         ]
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "items.0.id": [
           "distinct"
         ],

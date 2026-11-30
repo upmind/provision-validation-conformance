@@ -61,7 +61,7 @@
       },
       "data": {},
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "required_without"
         ]
@@ -78,7 +78,7 @@
         "other": ""
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "required_without"
         ]
@@ -95,7 +95,7 @@
         "other": null
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "required_without"
         ]
@@ -112,7 +112,7 @@
         "a": "x"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "required_without"
         ]

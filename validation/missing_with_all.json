@@ -27,7 +27,7 @@
         "value": "z"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "missing_with_all"
         ]

@@ -82,7 +82,7 @@
         "value": "a-b"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "alpha_score"
         ]
@@ -99,7 +99,7 @@
         "value": "a.b"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "alpha_score"
         ]
@@ -116,7 +116,7 @@
         "value": "a b"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "alpha_score"
         ]
@@ -133,7 +133,7 @@
         "value": "café"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "alpha_score"
         ]
@@ -150,7 +150,7 @@
         "value": "a-b"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "alpha_score"
         ]

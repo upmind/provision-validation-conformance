@@ -52,7 +52,7 @@
         "value": "a"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "between.string"
         ]
@@ -70,7 +70,7 @@
         "value": "abcde"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "between.string"
         ]
@@ -126,7 +126,7 @@
         "value": 5
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "between.numeric"
         ]
@@ -203,7 +203,7 @@
         ]
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "between.array"
         ]
@@ -221,7 +221,7 @@
         "value": []
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "between.array"
         ]

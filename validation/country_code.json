@@ -106,7 +106,7 @@
         "value": "XX"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "country_code"
         ]
@@ -123,7 +123,7 @@
         "value": "GBR"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "country_code"
         ]
@@ -140,7 +140,7 @@
         "value": "826"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "country_code"
         ]
@@ -157,7 +157,7 @@
         "value": "G"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "country_code"
         ]

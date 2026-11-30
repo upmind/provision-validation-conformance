@@ -250,7 +250,7 @@
         "phone": "+447400123456"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -268,7 +268,7 @@
         "country": "XX"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -285,7 +285,7 @@
         "phone": "+3312"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -302,7 +302,7 @@
         "phone": "07400123456"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -319,7 +319,7 @@
         "phone": "+999123456"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -336,7 +336,7 @@
         "phone": "+44"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -353,7 +353,7 @@
         "phone": "+abc"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -371,7 +371,7 @@
         "country": "GB"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -389,7 +389,7 @@
         "country": "GB"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -407,7 +407,7 @@
         "country": "GB"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -424,7 +424,7 @@
         "phone": "7400123456"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -444,7 +444,7 @@
         "country": "GB"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -462,7 +462,7 @@
         "country": "RS"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -480,7 +480,7 @@
         "country": "XK"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -497,7 +497,7 @@
         "phone": "+38138123456"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -515,7 +515,7 @@
         "country": "US"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -533,7 +533,7 @@
         "country": "RU"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -551,7 +551,7 @@
         "country": "AQ"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -569,7 +569,7 @@
         "country": 44
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]
@@ -587,7 +587,7 @@
         "country": ""
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "phone": [
           "international_phone"
         ]

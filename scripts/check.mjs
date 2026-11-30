@@ -83,14 +83,14 @@ for (const path of paths) {
       error(`${label}: keys must start with ${FIRST_KEYS.join(', ')}`);
     }
 
-    if ('codes' in c === c.valid) {
-      error(`${label}: codes must be present only on invalid cases`);
+    if ('error_codes' in c === c.valid) {
+      error(`${label}: error_codes must be present only on invalid cases`);
     }
 
-    for (const code of Object.values(c.codes ?? {}).flat()) {
+    for (const code of Object.values(c.error_codes ?? {}).flat()) {
       usedCodes.add(code);
 
-      if (!RULES.codes.includes(code)) {
+      if (!RULES.error_codes.includes(code)) {
         error(`${label}: code ${code} is not in rules.json`);
       }
     }
@@ -125,15 +125,15 @@ for (const rule of files.filter((rule) => !supported.includes(rule))) {
   errors.push(`rules.json: ${rule}.json has cases, but the rule is not in rules`);
 }
 
-if (!isSorted(RULES.codes)) {
-  errors.push('rules.json: codes is not sorted');
+if (!isSorted(RULES.error_codes)) {
+  errors.push('rules.json: error_codes is not sorted');
 }
 
-if (new Set(RULES.codes).size !== RULES.codes.length) {
+if (new Set(RULES.error_codes).size !== RULES.error_codes.length) {
   errors.push('rules.json: a code is listed twice');
 }
 
-for (const code of RULES.codes) {
+for (const code of RULES.error_codes) {
   if (!supported.includes(code.split('.')[0])) {
     errors.push(`rules.json: code ${code} does not start with a rule name`);
   }
@@ -175,8 +175,8 @@ for (const path of readdirSync(MESSAGES).filter((path) => path.endsWith('.json')
     continue;
   }
 
-  if (Object.keys(messages).join() !== RULES.codes.join()) {
-    error('the keys must equal codes in rules.json, in the same order');
+  if (Object.keys(messages).join() !== RULES.error_codes.join()) {
+    error('the keys must equal error_codes in rules.json, in the same order');
   }
 
   for (const [code, message] of Object.entries(messages)) {
@@ -201,5 +201,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `OK: ${supported.length} supported rules, ${RULES.codes.length} codes, ${paths.length} case files, ${caseCount} cases`,
+  `OK: ${supported.length} supported rules, ${RULES.error_codes.length} codes, ${paths.length} case files, ${caseCount} cases`,
 );

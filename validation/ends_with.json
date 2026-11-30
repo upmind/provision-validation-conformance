@@ -46,7 +46,7 @@
         "value": "example.com.au"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "ends_with"
         ]
@@ -63,7 +63,7 @@
         "value": "EXAMPLE.COM"
       },
       "valid": false,
-      "codes": {
+      "error_codes": {
         "value": [
           "ends_with"
         ]

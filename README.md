@@ -43,7 +43,7 @@ Both packages have the same content and the same version.
       "rules": { "value": ["string", "max:3"] },
       "data": { "value": "abcd" },
       "valid": false,
-      "codes": { "value": ["max.string"] }
+      "error_codes": { "value": ["max.string"] }
     }
   ]
 }
@@ -56,7 +56,7 @@ Both packages have the same content and the same version.
   Field names can use dot notation and `*` wildcards.
 - `data`: the input data. A field that is not in `data` is missing.
 - `valid`: whether the data passes all rules.
-- `codes`: for invalid cases only. The error codes, per field. The order is
+- `error_codes`: for invalid cases only. The error codes, per field. The order is
   not significant. See [Error codes](#error-codes).
 
 ## Supported rules
@@ -75,7 +75,7 @@ Validators must reject every rule which is not in the list.
 A validator reports one error code for each rule that fails. An application
 can map a code to a message, whichever validator reports it.
 
-`codes` in `rules.json` lists every code.
+`error_codes` in `rules.json` lists every code.
 
 - The code of most rules is the canonical rule name, e.g. `required`.
 - The code of a size rule is `rule.variant`. The size rules are `between`,
@@ -154,7 +154,7 @@ For each case:
 1. Validate `data` against `rules`.
 2. Get the error codes, per field.
 3. The case conforms if the result equals `valid` and the error codes equal
-   `codes`. Ignore the order. A valid case has no error codes. An error,
+   `error_codes`. Ignore the order. A valid case has no error codes. An error,
    e.g. an exception, does not conform.
 
 Also check that your validator supports every rule in `rules.json` and rejects
@@ -163,7 +163,7 @@ every other rule, and that it can report no code which is not in `rules.json`.
 ## Add or change cases
 
 1. Edit `validation/<rule>.json`. Keep the keys `name`, `rules`, `data`,
-   `valid` first, in that order. For a new rule, also add it and its codes to
+   `valid` first, in that order. For a new rule, also add it and its error codes to
    `rules.json`.
 2. Run the checks:
 
