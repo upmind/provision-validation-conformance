@@ -1,5 +1,8 @@
 # Validation conformance cases
 
+[![Packagist version](https://img.shields.io/packagist/v/upmind/provision-validation-conformance?label=packagist)](https://packagist.org/packages/upmind/provision-validation-conformance)
+[![npm version](https://img.shields.io/npm/v/@upmind-automation/provision-validation-conformance?label=npm)](https://www.npmjs.com/package/@upmind-automation/provision-validation-conformance)
+
 This package defines the expected behaviour of every validation rule that
 [`upmind/provision-provider-base`](https://github.com/upmind/provision-provider-base)
 data sets can use. Every validator implementation must pass every case.
