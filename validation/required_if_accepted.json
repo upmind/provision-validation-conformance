@@ -25,7 +25,7 @@
         "terms": true
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_if_accepted"
         ]
@@ -42,7 +42,7 @@
         "terms": "yes"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_if_accepted"
         ]
@@ -59,7 +59,7 @@
         "terms": "on"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_if_accepted"
         ]
@@ -76,7 +76,7 @@
         "terms": 1
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_if_accepted"
         ]
@@ -93,7 +93,7 @@
         "terms": "1"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_if_accepted"
         ]
@@ -110,7 +110,7 @@
         "terms": "true"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_if_accepted"
         ]

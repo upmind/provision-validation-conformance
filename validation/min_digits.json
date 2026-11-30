@@ -36,7 +36,7 @@
         "value": 12
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "min_digits"
         ]
@@ -65,7 +65,7 @@
         "value": "-123"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "min_digits"
         ]
@@ -82,7 +82,7 @@
         "value": "12.3"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "min_digits"
         ]
@@ -99,7 +99,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "min_digits"
         ]
@@ -116,7 +116,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "min_digits"
         ]

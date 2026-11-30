@@ -25,7 +25,7 @@
         "other": "y"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "prohibits"
         ]
@@ -94,7 +94,7 @@
         "b": "y"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "prohibits"
         ]

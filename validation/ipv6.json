@@ -72,7 +72,7 @@
         "value": "192.0.2.1"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "ipv6"
         ]
@@ -89,7 +89,7 @@
         "value": "2001::db8::1"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "ipv6"
         ]
@@ -106,7 +106,7 @@
         "value": "2001:db8::g"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "ipv6"
         ]
@@ -123,7 +123,7 @@
         "value": "[2001:db8::1]"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "ipv6"
         ]
@@ -140,7 +140,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "ipv6"
         ]

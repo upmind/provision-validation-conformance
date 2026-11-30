@@ -28,7 +28,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "integer"
         ]
@@ -46,10 +46,10 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "integer",
-          "min"
+          "min.numeric"
         ]
       }
     },
@@ -67,9 +67,9 @@
         "value": "a-b"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "min"
+          "min.string"
         ]
       }
     },
@@ -86,7 +86,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "integer"
         ]
@@ -110,13 +110,13 @@
         "b": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "a": [
           "integer"
         ],
         "b": [
           "integer",
-          "min"
+          "min.numeric"
         ]
       }
     }

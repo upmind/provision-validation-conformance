@@ -58,7 +58,7 @@
         }
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_array_keys"
         ]
@@ -75,7 +75,7 @@
         "value": []
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_array_keys"
         ]
@@ -106,7 +106,7 @@
         "value": "a"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_array_keys"
         ]
@@ -133,7 +133,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "required_array_keys"
         ]

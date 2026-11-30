@@ -30,6 +30,7 @@ const validate = new Ajv2020({ allErrors: true, allowUnionTypes: true }).compile
 );
 const paths = readdirSync(DIRECTORY).filter((path) => path.endsWith('.json')).sort();
 let caseCount = 0;
+const usedCodes = new Set();
 
 if (paths.length === 0) {
   errors.push('validation/ has no case files');
@@ -82,8 +83,16 @@ for (const path of paths) {
       error(`${label}: keys must start with ${FIRST_KEYS.join(', ')}`);
     }
 
-    if ('failed' in c === c.valid) {
-      error(`${label}: failed must be present only on invalid cases`);
+    if ('codes' in c === c.valid) {
+      error(`${label}: codes must be present only on invalid cases`);
+    }
+
+    for (const code of Object.values(c.codes ?? {}).flat()) {
+      usedCodes.add(code);
+
+      if (!RULES.codes.includes(code)) {
+        error(`${label}: code ${code} is not in rules.json`);
+      }
     }
 
     for (const rules of Object.values(c.rules)) {
@@ -116,6 +125,24 @@ for (const rule of files.filter((rule) => !supported.includes(rule))) {
   errors.push(`rules.json: ${rule}.json has cases, but the rule is not in rules`);
 }
 
+if (!isSorted(RULES.codes)) {
+  errors.push('rules.json: codes is not sorted');
+}
+
+if (new Set(RULES.codes).size !== RULES.codes.length) {
+  errors.push('rules.json: a code is listed twice');
+}
+
+for (const code of RULES.codes) {
+  if (!supported.includes(code.split('.')[0])) {
+    errors.push(`rules.json: code ${code} does not start with a rule name`);
+  }
+
+  if (!usedCodes.has(code)) {
+    errors.push(`rules.json: no case has code ${code}`);
+  }
+}
+
 for (const [alias, rule] of Object.entries(RULES.aliases)) {
   if (!supported.includes(rule) || supported.includes(alias)) {
     errors.push(`rules.json: alias ${alias} must name a rule and must not be one`);
@@ -128,4 +155,6 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`OK: ${supported.length} supported rules, ${paths.length} case files, ${caseCount} cases`);
+console.log(
+  `OK: ${supported.length} supported rules, ${RULES.codes.length} codes, ${paths.length} case files, ${caseCount} cases`,
+);

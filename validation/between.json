@@ -52,9 +52,9 @@
         "value": "a"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "between"
+          "between.string"
         ]
       }
     },
@@ -70,9 +70,9 @@
         "value": "abcde"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "between"
+          "between.string"
         ]
       }
     },
@@ -126,9 +126,9 @@
         "value": 5
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "between"
+          "between.numeric"
         ]
       }
     },
@@ -203,9 +203,9 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "between"
+          "between.array"
         ]
       }
     },
@@ -221,9 +221,9 @@
         "value": []
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "between"
+          "between.array"
         ]
       }
     }

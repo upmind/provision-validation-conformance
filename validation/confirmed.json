@@ -26,7 +26,7 @@
         "password_confirmation": "other"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "password": [
           "confirmed"
         ]
@@ -44,7 +44,7 @@
         "password_confirmation": "Secret"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "password": [
           "confirmed"
         ]
@@ -61,7 +61,7 @@
         "password": "secret"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "password": [
           "confirmed"
         ]
@@ -79,7 +79,7 @@
         "password_confirmation": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "password": [
           "confirmed"
         ]
@@ -97,7 +97,7 @@
         "pin_confirmation": "1234"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "pin": [
           "confirmed"
         ]
@@ -140,7 +140,7 @@
         "repeat": "other"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "password": [
           "confirmed"
         ]

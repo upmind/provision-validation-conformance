@@ -36,7 +36,7 @@
         "value": 12
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "multiple_of"
         ]
@@ -101,7 +101,7 @@
         "value": "1.8"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "multiple_of"
         ]
@@ -118,7 +118,7 @@
         "value": 7.5
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "multiple_of"
         ]
@@ -135,7 +135,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "multiple_of"
         ]
@@ -152,7 +152,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "multiple_of"
         ]
@@ -169,7 +169,7 @@
         "value": 5
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "multiple_of"
         ]

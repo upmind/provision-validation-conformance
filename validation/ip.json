@@ -58,7 +58,7 @@
         "value": "256.1.1.1"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "ip"
         ]
@@ -75,7 +75,7 @@
         "value": "192.168.0"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "ip"
         ]
@@ -92,7 +92,7 @@
         "value": "192.168.0.1/24"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "ip"
         ]
@@ -109,7 +109,7 @@
         "value": "example.com"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "ip"
         ]

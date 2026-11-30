@@ -36,7 +36,7 @@
         "value": "2024-01-16"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "before_or_equal"
         ]
@@ -67,7 +67,7 @@
         "value": "2024-01-16"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "before_or_equal"
         ]
@@ -96,7 +96,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "before_or_equal"
         ]

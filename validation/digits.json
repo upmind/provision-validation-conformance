@@ -48,7 +48,7 @@
         "value": "123"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "digits"
         ]
@@ -65,7 +65,7 @@
         "value": "12345"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "digits"
         ]
@@ -82,7 +82,7 @@
         "value": "-123"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "digits"
         ]
@@ -99,7 +99,7 @@
         "value": "12.3"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "digits"
         ]
@@ -116,7 +116,7 @@
         "value": "12a4"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "digits"
         ]
@@ -133,7 +133,7 @@
         "value": 1.5
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "digits"
         ]
@@ -150,7 +150,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "digits"
         ]
@@ -167,7 +167,7 @@
         "value": true
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "digits"
         ]

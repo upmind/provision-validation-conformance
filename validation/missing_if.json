@@ -25,7 +25,7 @@
         "value": "x"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "missing_if"
         ]
@@ -43,7 +43,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "missing_if"
         ]
@@ -86,7 +86,7 @@
         "value": "x"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "missing_if"
         ]

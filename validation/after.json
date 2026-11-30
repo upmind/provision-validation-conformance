@@ -24,7 +24,7 @@
         "value": "2024-01-15"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "after"
         ]
@@ -41,7 +41,7 @@
         "value": "2024-01-14"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "after"
         ]
@@ -96,7 +96,7 @@
         "value": "2024-01-15"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "after"
         ]
@@ -139,7 +139,7 @@
         "value": "14/01/2024"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "after"
         ]
@@ -156,7 +156,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "after"
         ]
@@ -173,7 +173,7 @@
         "value": 20240116
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "after"
         ]
@@ -190,7 +190,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "after"
         ]
@@ -209,7 +209,7 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "after"
         ]

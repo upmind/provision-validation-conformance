@@ -61,7 +61,7 @@
         }
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "list"
         ]
@@ -81,7 +81,7 @@
         }
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "list"
         ]
@@ -98,7 +98,7 @@
         "value": "a"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "list"
         ]
@@ -115,7 +115,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "list"
         ]
@@ -132,7 +132,7 @@
         "value": 1
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "list"
         ]

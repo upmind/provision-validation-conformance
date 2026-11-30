@@ -22,7 +22,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "missing"
         ]
@@ -39,7 +39,7 @@
         "value": ""
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "missing"
         ]
@@ -56,7 +56,7 @@
         "value": []
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "missing"
         ]
@@ -73,7 +73,7 @@
         "value": "x"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "missing"
         ]
@@ -90,7 +90,7 @@
         "value": false
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "missing"
         ]

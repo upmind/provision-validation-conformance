@@ -43,7 +43,7 @@
         }
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "in_array_keys"
         ]
@@ -74,7 +74,7 @@
         "value": []
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "in_array_keys"
         ]
@@ -91,7 +91,7 @@
         "value": "a"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "in_array_keys"
         ]
@@ -108,7 +108,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "in_array_keys"
         ]

@@ -26,9 +26,9 @@
         "value": 5
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "lt"
+          "lt.numeric"
         ]
       }
     },
@@ -44,9 +44,9 @@
         "value": 6
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "lt"
+          "lt.numeric"
         ]
       }
     },
@@ -62,9 +62,9 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "lt"
+          "lt.string"
         ]
       }
     },
@@ -80,9 +80,9 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "lt"
+          "lt.string"
         ]
       }
     },
@@ -101,9 +101,9 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "lt"
+          "lt.array"
         ]
       }
     },
@@ -140,9 +140,9 @@
         "value": 5
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "lt"
+          "lt.numeric"
         ]
       }
     },
@@ -158,9 +158,9 @@
         "value": 1
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
-          "lt"
+          "lt.numeric"
         ]
       }
     }

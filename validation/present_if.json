@@ -51,7 +51,7 @@
         "type": "a"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "present_if"
         ]
@@ -90,7 +90,7 @@
         "type": "b"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "present_if"
         ]
@@ -107,7 +107,7 @@
         "flag": true
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "present_if"
         ]

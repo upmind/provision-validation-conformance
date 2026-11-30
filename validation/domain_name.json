@@ -154,7 +154,7 @@
         "value": "example"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -171,7 +171,7 @@
         "value": "-example.com"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -188,7 +188,7 @@
         "value": "example-.com"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -205,7 +205,7 @@
         "value": "exa_mple.com"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -222,7 +222,7 @@
         "value": "example..com"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -239,7 +239,7 @@
         "value": "example.com."
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -256,7 +256,7 @@
         "value": ".example.com"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -273,7 +273,7 @@
         "value": "exa mple.com"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -290,7 +290,7 @@
         "value": "bücher.example"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -307,7 +307,7 @@
         "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -324,7 +324,7 @@
         "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -341,7 +341,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]
@@ -358,7 +358,7 @@
         "value": "example"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "domain_name"
         ]

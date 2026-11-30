@@ -84,7 +84,7 @@
         "value": true
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "declined"
         ]
@@ -101,7 +101,7 @@
         "value": "yes"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "declined"
         ]
@@ -118,7 +118,7 @@
         "value": "NO"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "declined"
         ]
@@ -135,7 +135,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "declined"
         ]
@@ -150,7 +150,7 @@
       },
       "data": {},
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "declined"
         ]
@@ -167,7 +167,7 @@
         "value": ""
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "declined"
         ]
@@ -184,7 +184,7 @@
         "value": "n"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "declined"
         ]

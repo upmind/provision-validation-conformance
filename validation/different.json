@@ -26,7 +26,7 @@
         "value": "a"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "different"
         ]
@@ -97,7 +97,7 @@
         "value": "y"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "different"
         ]

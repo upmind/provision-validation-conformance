@@ -24,7 +24,7 @@
         "value": "foobar"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "doesnt_start_with"
         ]
@@ -41,7 +41,7 @@
         "value": "barfoo"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "doesnt_start_with"
         ]
@@ -82,7 +82,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "doesnt_start_with"
         ]
@@ -99,7 +99,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "doesnt_start_with"
         ]
@@ -118,7 +118,7 @@
         ]
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "doesnt_start_with"
         ]

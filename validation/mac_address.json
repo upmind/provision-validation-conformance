@@ -60,7 +60,7 @@
         "value": "001A2B3C4D5E"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "mac_address"
         ]
@@ -77,7 +77,7 @@
         "value": "00:1A:2B:3C:4D"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "mac_address"
         ]
@@ -94,7 +94,7 @@
         "value": "00:1A:2B:3C:4D:5G"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "mac_address"
         ]
@@ -111,7 +111,7 @@
         "value": "00:1A-2B:3C-4D:5E"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "mac_address"
         ]
@@ -128,7 +128,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "mac_address"
         ]
@@ -145,7 +145,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "mac_address"
         ]

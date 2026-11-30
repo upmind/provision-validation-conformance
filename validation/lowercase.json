@@ -36,7 +36,7 @@
         "value": "aBc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "lowercase"
         ]
@@ -53,7 +53,7 @@
         "value": "ABC"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "lowercase"
         ]
@@ -94,7 +94,7 @@
         "value": "É"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "lowercase"
         ]
@@ -111,7 +111,7 @@
         "value": 123
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "lowercase"
         ]
@@ -128,7 +128,7 @@
         "value": null
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "lowercase"
         ]

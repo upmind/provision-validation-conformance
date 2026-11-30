@@ -106,7 +106,7 @@
         "value": 3
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "step"
         ]
@@ -123,7 +123,7 @@
         "value": 1.25
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "step"
         ]
@@ -140,7 +140,7 @@
         "value": 1.5
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "integer"
         ]
@@ -157,7 +157,7 @@
         "value": "abc"
       },
       "valid": false,
-      "failed": {
+      "codes": {
         "value": [
           "numeric"
         ]
