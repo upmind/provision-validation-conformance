@@ -1,9 +1,5 @@
 # Changelog
 
-## Unreleased
-
-- Add Packagist and npm version badges to the README.
-
 ## 2.0.2
 
 - Rename the npm package to `@upmind-automation/provision-validation-conformance`.
