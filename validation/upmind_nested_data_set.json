@@ -233,6 +233,39 @@
           "required"
         ]
       }
+    },
+    {
+      "name": "nested field with a size rule has its own variant",
+      "rules": {
+        "limits": [
+          "upmind_nested_data_set"
+        ],
+        "limits.count": [
+          "integer",
+          "min:5"
+        ],
+        "limits.tags": [
+          "array",
+          "min:2"
+        ]
+      },
+      "data": {
+        "limits": {
+          "count": 1,
+          "tags": [
+            "a"
+          ]
+        }
+      },
+      "valid": false,
+      "error_codes": {
+        "limits.count": [
+          "min.numeric"
+        ],
+        "limits.tags": [
+          "min.array"
+        ]
+      }
     }
   ]
 }

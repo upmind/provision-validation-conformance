@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1
+
+- Fix the README: a field with `gt`, `gte`, `lt` or `lte` and a numeric value
+  has the `numeric` variant. The cases of 2.0.0 are correct.
+- Add a `gt` case and an `upmind_nested_data_set` case for the variant.
+
 ## 2.0.0
 
 - **Breaking:** each invalid case has `error_codes` in place of `failed`. A code is

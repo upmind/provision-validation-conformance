@@ -81,10 +81,16 @@ can map a code to a message, whichever validator reports it.
 - The code of a size rule is `rule.variant`. The size rules are `between`,
   `gt`, `gte`, `lt`, `lte`, `max`, `min` and `size`. The variants are
   `numeric`, `array` and `string`.
-- The other rules of the field give the variant. The value does not.
+- The other rules of the field give the variant. Use the first line that
+  applies:
   1. `numeric`: the field has `numeric`, `integer` or `decimal`.
-  2. `array`: the field has `array` or `list`.
-  3. `string`: all other fields.
+  2. `numeric`: the field has `gt`, `gte`, `lt` or `lte`, and the value is a
+     number or a numeric string. These four rules compare such a value as a
+     number.
+  3. `array`: the field has `array` or `list`.
+  4. `string`: all other fields.
+- The value gives the variant in line 2 only. `min:3` with the value
+  `[1, 2]` and no `array` rule has the code `min.string`.
 - Some rules have no code, because they never fail, e.g. `nullable` and
   `exclude_if`.
 

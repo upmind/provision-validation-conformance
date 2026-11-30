@@ -209,6 +209,23 @@
       }
     },
     {
+      "name": "number without a numeric rule has the numeric variant",
+      "rules": {
+        "value": [
+          "gt:5"
+        ]
+      },
+      "data": {
+        "value": 3
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "gt.numeric"
+        ]
+      }
+    },
+    {
       "name": "other field is missing",
       "rules": {
         "value": [
