@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.2
+
+- Rename the npm package to `@upmind-automation/provision-validation-conformance`.
+  The Composer package and the content do not change.
+
 ## 2.0.1
 
 - Fix the README: a field with `gt`, `gte`, `lt` or `lte` and a numeric value
