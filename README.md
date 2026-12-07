@@ -8,8 +8,9 @@ This package defines the expected behaviour of every validation rule that
 data sets can use. Every validator implementation must pass every case.
 
 The expected results are the results of the Laravel validator, which
-`upmind/provision-provider-base` uses. A case that looks wrong can be Laravel
-behaviour: e.g. `before` passes for a value which is not a date.
+`upmind/provision-provider-base` uses. The cases follow Laravel 13.45. A case
+that looks wrong can be Laravel behaviour: e.g. `before` passes for a value
+which is not a date.
 
 The package contains data, a schema and checks. It contains no validator code.
 Each consumer keeps its own runner.
@@ -75,8 +76,9 @@ Validators must reject every rule which is not in the list.
 
 ## Error codes
 
-A validator reports one error code for each rule that fails. An application
-can map a code to a message, whichever validator reports it.
+A validator reports one error code for each rule that fails. A field has each
+code once. An application can map a code to a message, whichever validator
+reports it.
 
 `error_codes` in `rules.json` lists every code.
 
@@ -114,8 +116,8 @@ is, or as the source for translations.
 - A message does not name the field. Show it next to the field.
 - A placeholder is a name in braces, e.g. `{min}`. This is the simple argument
   syntax of ICU MessageFormat.
-- A placeholder is always a number. Its value is a parameter of the rule, as
-  the rule string has it. For `min:3`, `{min}` is `3`.
+- A placeholder is always a number: the numeric value of a parameter of the
+  rule. For `min:3`, `{min}` is `3`.
 - The messages are not part of the conformance cases. A validator can use
   other text.
 
@@ -137,8 +139,9 @@ same placeholders.
 ## Rule names
 
 A rule string is `name` or `name:parameters`. The canonical name is snake case.
-Validators must accept `-` in place of `_`, e.g. `alpha-dash`, and the aliases
-in `rules.json`.
+Validators must accept the canonical names and the aliases in `rules.json`.
+Cases use these names only. A validator can reject every other spelling, e.g.
+`alpha-dash`.
 
 ## Determinism
 

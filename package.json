@@ -1,6 +1,6 @@
 {
   "name": "@upmind-automation/provision-validation-conformance",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Validation conformance cases for Upmind provision data sets",
   "license": "GPL-3.0-only",
   "repository": {

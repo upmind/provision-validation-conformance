@@ -592,6 +592,76 @@
           "international_phone"
         ]
       }
+    },
+    {
+      "name": "integer value without a plus sign",
+      "rules": {
+        "phone": [
+          "international_phone"
+        ]
+      },
+      "data": {
+        "phone": 447400123456
+      },
+      "valid": false,
+      "error_codes": {
+        "phone": [
+          "international_phone"
+        ]
+      }
+    },
+    {
+      "name": "boolean value",
+      "rules": {
+        "phone": [
+          "international_phone"
+        ]
+      },
+      "data": {
+        "phone": true
+      },
+      "valid": false,
+      "error_codes": {
+        "phone": [
+          "international_phone"
+        ]
+      }
+    },
+    {
+      "name": "array value without country",
+      "rules": {
+        "phone": [
+          "international_phone"
+        ]
+      },
+      "data": {
+        "phone": [
+          "+447400123456"
+        ]
+      },
+      "valid": false,
+      "error_codes": {
+        "phone": [
+          "international_phone"
+        ]
+      }
+    },
+    {
+      "name": "null value",
+      "rules": {
+        "phone": [
+          "international_phone"
+        ]
+      },
+      "data": {
+        "phone": null
+      },
+      "valid": false,
+      "error_codes": {
+        "phone": [
+          "international_phone"
+        ]
+      }
     }
   ]
 }

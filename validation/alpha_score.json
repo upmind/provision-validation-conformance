@@ -26,18 +26,6 @@
       "valid": true
     },
     {
-      "name": "alias alpha-score",
-      "rules": {
-        "value": [
-          "alpha-score"
-        ]
-      },
-      "data": {
-        "value": "abc"
-      },
-      "valid": true
-    },
-    {
       "name": "missing field is not validated",
       "rules": {
         "value": [
@@ -131,23 +119,6 @@
       },
       "data": {
         "value": "café"
-      },
-      "valid": false,
-      "error_codes": {
-        "value": [
-          "alpha_score"
-        ]
-      }
-    },
-    {
-      "name": "alias alpha-score with dash",
-      "rules": {
-        "value": [
-          "alpha-score"
-        ]
-      },
-      "data": {
-        "value": "a-b"
       },
       "valid": false,
       "error_codes": {

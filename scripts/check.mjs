@@ -12,16 +12,11 @@ const RULES = JSON.parse(readFileSync(join(ROOT, 'rules.json'), 'utf8'));
 const ALIASES = RULES.aliases;
 const FIRST_KEYS = ['name', 'rules', 'data', 'valid'];
 
-/** Get the canonical name of a rule string: snake case, without parameters. */
+/** Get the canonical name of a rule string, without parameters. */
 function ruleName(rule) {
-  const [name] = rule.trim().split(':');
-  const studly = name
-    .split(/[-_\s]+/)
-    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-    .join('');
-  const snake = studly.replace(/(.)(?=[A-Z])/g, '$1_').toLowerCase();
+  const [name] = rule.split(':');
 
-  return ALIASES[snake] ?? snake;
+  return ALIASES[name] ?? name;
 }
 
 const errors = [];
@@ -95,8 +90,13 @@ for (const path of paths) {
       }
     }
 
-    for (const rules of Object.values(c.rules)) {
-      rules.forEach((rule) => usedRules.add(ruleName(rule)));
+    for (const rule of Object.values(c.rules).flat()) {
+      const name = ruleName(rule);
+      usedRules.add(name);
+
+      if (!RULES.rules.includes(name)) {
+        error(`${label}: rule ${rule} does not have a name or an alias of rules.json`);
+      }
     }
   });
 

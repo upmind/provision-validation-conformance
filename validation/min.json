@@ -203,6 +203,24 @@
           "min.string"
         ]
       }
+    },
+    {
+      "name": "the same rule twice gives the code once",
+      "rules": {
+        "value": [
+          "min:3",
+          "min:5"
+        ]
+      },
+      "data": {
+        "value": "ab"
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "min.string"
+        ]
+      }
     }
   ]
 }

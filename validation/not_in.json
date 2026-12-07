@@ -112,7 +112,12 @@
           "a"
         ]
       },
-      "valid": true
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "not_in"
+        ]
+      }
     },
     {
       "name": "boolean true with item 1",
@@ -123,6 +128,119 @@
       },
       "data": {
         "value": true
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "not_in"
+        ]
+      }
+    },
+    {
+      "name": "array value without an item in the list",
+      "rules": {
+        "value": [
+          "not_in:a,b"
+        ]
+      },
+      "data": {
+        "value": [
+          "c"
+        ]
+      },
+      "valid": true
+    },
+    {
+      "name": "nested array item is not compared",
+      "rules": {
+        "value": [
+          "not_in:a"
+        ]
+      },
+      "data": {
+        "value": [
+          [
+            "a"
+          ]
+        ]
+      },
+      "valid": true
+    },
+    {
+      "name": "string that is not numeric",
+      "rules": {
+        "value": [
+          "not_in:1"
+        ]
+      },
+      "data": {
+        "value": "1a"
+      },
+      "valid": true
+    },
+    {
+      "name": "array value with one item in the list",
+      "rules": {
+        "value": [
+          "not_in:a,b"
+        ]
+      },
+      "data": {
+        "value": [
+          "c",
+          "a"
+        ]
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "not_in"
+        ]
+      }
+    },
+    {
+      "name": "numeric string with a leading zero",
+      "rules": {
+        "value": [
+          "not_in:1"
+        ]
+      },
+      "data": {
+        "value": "01"
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "not_in"
+        ]
+      }
+    },
+    {
+      "name": "numeric string with a plus sign",
+      "rules": {
+        "value": [
+          "not_in:1"
+        ]
+      },
+      "data": {
+        "value": "+1"
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "not_in"
+        ]
+      }
+    },
+    {
+      "name": "numeric string with a decimal part",
+      "rules": {
+        "value": [
+          "not_in:1"
+        ]
+      },
+      "data": {
+        "value": "1.0"
       },
       "valid": false,
       "error_codes": {

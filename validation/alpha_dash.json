@@ -14,18 +14,6 @@
       "valid": true
     },
     {
-      "name": "alias alpha-dash",
-      "rules": {
-        "value": [
-          "alpha-dash"
-        ]
-      },
-      "data": {
-        "value": "a-b"
-      },
-      "valid": true
-    },
-    {
       "name": "non-ASCII letter",
       "rules": {
         "value": [
@@ -73,23 +61,6 @@
       },
       "data": {
         "value": "a b"
-      },
-      "valid": false,
-      "error_codes": {
-        "value": [
-          "alpha_dash"
-        ]
-      }
-    },
-    {
-      "name": "alias alpha-dash with slash",
-      "rules": {
-        "value": [
-          "alpha-dash"
-        ]
-      },
-      "data": {
-        "value": "a/b"
       },
       "valid": false,
       "error_codes": {

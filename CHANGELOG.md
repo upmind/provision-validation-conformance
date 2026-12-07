@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.0.3
+
+- Remove the rule that a validator must accept `-` in place of `_` in a rule
+  name. Remove the eight cases that use such a name, e.g. `alpha-dash`. Cases
+  use the canonical names and the aliases of `rules.json` only. The checks
+  reject every other name in a case.
+- Follow Laravel 13.45. It changed two rules:
+  - `not_in` checks each item of an array value, and compares numeric strings
+    as numbers. The case `array value` is now invalid.
+  - `doesnt_contain` compares each item as a string. The case
+    `integer item and string parameter` is now invalid.
+- A field has each error code once. Add cases to `integer`, `min` and
+  `numeric`.
+- Add cases for values which are not strings to `country_code` and
+  `international_phone`: `international_phone` reads a string or an integer,
+  and `country_code` reads a string. Each other type is invalid.
+- Fix the README: a placeholder is the numeric value of a rule parameter.
+
 ## 2.0.2
 
 - Rename the npm package to `@upmind-automation/provision-validation-conformance`.

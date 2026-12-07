@@ -162,6 +162,76 @@
           "country_code"
         ]
       }
+    },
+    {
+      "name": "integer value",
+      "rules": {
+        "value": [
+          "country_code"
+        ]
+      },
+      "data": {
+        "value": 826
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "country_code"
+        ]
+      }
+    },
+    {
+      "name": "boolean value",
+      "rules": {
+        "value": [
+          "country_code"
+        ]
+      },
+      "data": {
+        "value": true
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "country_code"
+        ]
+      }
+    },
+    {
+      "name": "array value",
+      "rules": {
+        "value": [
+          "country_code"
+        ]
+      },
+      "data": {
+        "value": [
+          "GB"
+        ]
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "country_code"
+        ]
+      }
+    },
+    {
+      "name": "null value",
+      "rules": {
+        "value": [
+          "country_code"
+        ]
+      },
+      "data": {
+        "value": null
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "country_code"
+        ]
+      }
     }
   ]
 }
