@@ -167,6 +167,24 @@
           "numeric"
         ]
       }
+    },
+    {
+      "name": "step gives the same code once",
+      "rules": {
+        "value": [
+          "numeric",
+          "step:2"
+        ]
+      },
+      "data": {
+        "value": "abc"
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "numeric"
+        ]
+      }
     }
   ]
 }

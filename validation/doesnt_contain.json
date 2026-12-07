@@ -82,7 +82,12 @@
           2
         ]
       },
-      "valid": true
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "doesnt_contain"
+        ]
+      }
     },
     {
       "name": "empty array",
@@ -122,6 +127,55 @@
       },
       "data": {
         "value": null
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "doesnt_contain"
+        ]
+      }
+    },
+    {
+      "name": "numeric string item in another form",
+      "rules": {
+        "value": [
+          "doesnt_contain:1"
+        ]
+      },
+      "data": {
+        "value": [
+          "01"
+        ]
+      },
+      "valid": true
+    },
+    {
+      "name": "nested array item is not compared",
+      "rules": {
+        "value": [
+          "doesnt_contain:a"
+        ]
+      },
+      "data": {
+        "value": [
+          [
+            "a"
+          ]
+        ]
+      },
+      "valid": true
+    },
+    {
+      "name": "boolean true item with parameter 1",
+      "rules": {
+        "value": [
+          "doesnt_contain:1"
+        ]
+      },
+      "data": {
+        "value": [
+          true
+        ]
       },
       "valid": false,
       "error_codes": {

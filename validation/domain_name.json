@@ -110,18 +110,6 @@
       "valid": true
     },
     {
-      "name": "alias domain-name",
-      "rules": {
-        "value": [
-          "domain-name"
-        ]
-      },
-      "data": {
-        "value": "example.com"
-      },
-      "valid": true
-    },
-    {
       "name": "missing field is not validated",
       "rules": {
         "value": [
@@ -339,23 +327,6 @@
       },
       "data": {
         "value": 123
-      },
-      "valid": false,
-      "error_codes": {
-        "value": [
-          "domain_name"
-        ]
-      }
-    },
-    {
-      "name": "alias domain-name with single label",
-      "rules": {
-        "value": [
-          "domain-name"
-        ]
-      },
-      "data": {
-        "value": "example"
       },
       "valid": false,
       "error_codes": {

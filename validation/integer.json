@@ -198,6 +198,24 @@
           "integer"
         ]
       }
+    },
+    {
+      "name": "step gives the same code once",
+      "rules": {
+        "value": [
+          "integer",
+          "step:1"
+        ]
+      },
+      "data": {
+        "value": 1.5
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "integer"
+        ]
+      }
     }
   ]
 }

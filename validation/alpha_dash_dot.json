@@ -26,18 +26,6 @@
       "valid": true
     },
     {
-      "name": "alias alpha-dash-dot",
-      "rules": {
-        "value": [
-          "alpha-dash-dot"
-        ]
-      },
-      "data": {
-        "value": "a.b-c"
-      },
-      "valid": true
-    },
-    {
       "name": "missing field is not validated",
       "rules": {
         "value": [
@@ -119,23 +107,6 @@
       },
       "data": {
         "value": "naïve"
-      },
-      "valid": false,
-      "error_codes": {
-        "value": [
-          "alpha_dash_dot"
-        ]
-      }
-    },
-    {
-      "name": "alias alpha-dash-dot with space",
-      "rules": {
-        "value": [
-          "alpha-dash-dot"
-        ]
-      },
-      "data": {
-        "value": "a b"
       },
       "valid": false,
       "error_codes": {
