@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Add the `type` rule. Its parameters are one or more of `string`, `integer`,
+  `numeric`, `boolean` and `array`. A value passes if it passes one of these
+  rules, e.g. `type:string,integer` accepts a string or an integer.
+
 ## 2.0.3
 
 - Remove the rule that a validator must accept `-` in place of `_` in a rule

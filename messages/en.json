@@ -115,6 +115,7 @@
   "step": "Must be a multiple of {step}.",
   "string": "Must be text.",
   "timezone": "Enter a valid time zone.",
+  "type": "The type of the value is not correct.",
   "ulid": "Enter a valid ULID.",
   "uppercase": "Must be uppercase.",
   "url": "Enter a valid URL.",
