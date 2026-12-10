@@ -1,0 +1,297 @@
+{
+  "rule": "type",
+  "cases": [
+    {
+      "name": "string for string or integer",
+      "rules": {
+        "value": [
+          "type:string,integer"
+        ]
+      },
+      "data": {
+        "value": "a"
+      },
+      "valid": true
+    },
+    {
+      "name": "integer for string or integer",
+      "rules": {
+        "value": [
+          "type:string,integer"
+        ]
+      },
+      "data": {
+        "value": 1
+      },
+      "valid": true
+    },
+    {
+      "name": "float for string or integer",
+      "rules": {
+        "value": [
+          "type:string,integer"
+        ]
+      },
+      "data": {
+        "value": 1.5
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "type"
+        ]
+      }
+    },
+    {
+      "name": "list for string or integer",
+      "rules": {
+        "value": [
+          "type:string,integer"
+        ]
+      },
+      "data": {
+        "value": [
+          "a"
+        ]
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "type"
+        ]
+      }
+    },
+    {
+      "name": "map for string or integer",
+      "rules": {
+        "value": [
+          "type:string,integer"
+        ]
+      },
+      "data": {
+        "value": {
+          "a": 1
+        }
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "type"
+        ]
+      }
+    },
+    {
+      "name": "null",
+      "rules": {
+        "value": [
+          "type:string,integer"
+        ]
+      },
+      "data": {
+        "value": null
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "type"
+        ]
+      }
+    },
+    {
+      "name": "null with nullable",
+      "rules": {
+        "value": [
+          "nullable",
+          "type:string,integer"
+        ]
+      },
+      "data": {
+        "value": null
+      },
+      "valid": true
+    },
+    {
+      "name": "empty string is not validated",
+      "rules": {
+        "value": [
+          "type:integer,numeric"
+        ]
+      },
+      "data": {
+        "value": ""
+      },
+      "valid": true
+    },
+    {
+      "name": "missing field is not validated",
+      "rules": {
+        "value": [
+          "type:string,integer"
+        ]
+      },
+      "data": {},
+      "valid": true
+    },
+    {
+      "name": "decimal string for integer or numeric",
+      "rules": {
+        "value": [
+          "type:integer,numeric"
+        ]
+      },
+      "data": {
+        "value": "1.5"
+      },
+      "valid": true
+    },
+    {
+      "name": "letters for integer or numeric",
+      "rules": {
+        "value": [
+          "type:integer,numeric"
+        ]
+      },
+      "data": {
+        "value": "abc"
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "type"
+        ]
+      }
+    },
+    {
+      "name": "boolean for string or numeric",
+      "rules": {
+        "value": [
+          "type:string,numeric"
+        ]
+      },
+      "data": {
+        "value": true
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "type"
+        ]
+      }
+    },
+    {
+      "name": "string 1 for integer or boolean",
+      "rules": {
+        "value": [
+          "type:integer,boolean"
+        ]
+      },
+      "data": {
+        "value": "1"
+      },
+      "valid": true
+    },
+    {
+      "name": "string true for integer or boolean",
+      "rules": {
+        "value": [
+          "type:integer,boolean"
+        ]
+      },
+      "data": {
+        "value": "true"
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "type"
+        ]
+      }
+    },
+    {
+      "name": "list for string or array",
+      "rules": {
+        "value": [
+          "type:string,array"
+        ]
+      },
+      "data": {
+        "value": [
+          "a"
+        ]
+      },
+      "valid": true
+    },
+    {
+      "name": "map for string or array",
+      "rules": {
+        "value": [
+          "type:string,array"
+        ]
+      },
+      "data": {
+        "value": {
+          "a": 1
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "integer for string or array",
+      "rules": {
+        "value": [
+          "type:string,array"
+        ]
+      },
+      "data": {
+        "value": 1
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "type"
+        ]
+      }
+    },
+    {
+      "name": "one type",
+      "rules": {
+        "value": [
+          "type:string"
+        ]
+      },
+      "data": {
+        "value": "a"
+      },
+      "valid": true
+    },
+    {
+      "name": "one type with another value",
+      "rules": {
+        "value": [
+          "type:string"
+        ]
+      },
+      "data": {
+        "value": 1
+      },
+      "valid": false,
+      "error_codes": {
+        "value": [
+          "type"
+        ]
+      }
+    },
+    {
+      "name": "each type",
+      "rules": {
+        "value": [
+          "type:string,integer,numeric,boolean,array"
+        ]
+      },
+      "data": {
+        "value": 1.5
+      },
+      "valid": true
+    }
+  ]
+}
